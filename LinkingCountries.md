@@ -1,5 +1,3 @@
-## Introduction
-
 This example links countries from [DBpedia](http://dbpedia.org/) with countries from [the Mondial database](http://www.dbis.informatik.uni-goettingen.de/Mondial/). These databases share no common identifiers for countries, and so to link them we have to resort to using Duke in [RecordLinkageMode]().
 
 We have [one CSV file dump from DBpedia](https://github.com/larsga/Duke/blob/master/doc/example-data/countries-dbpedia.csv), with the columns ID, NAME, AREA, and CAPITAL. We also have [one from Mondial](https://github.com/larsga/Duke/blob/master/doc/example-data/countries-dbpedia.csv), with the columns ID, NAME, CAPITAL, and AREA.
