@@ -63,7 +63,7 @@ If you have a big data set you'll need to make a subset and run the genetic algo
 
 You may want to set the ```--threads=N``` parameter to the number of CPU cores you have in order to speed things up.
 
-See also the [PerformanceTuning]() page.
+See also the [PerformanceTuning](https://github.com/larsga/Duke/wiki/PerformanceTuining) page.
 
 ## Background
 
