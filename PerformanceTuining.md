@@ -2,7 +2,7 @@ This page contains a list of tips for making Duke run faster.
 
 ## Turn off fuzzy searching
 
-Duke uses fuzzy searching in Lucene by default, which is very slow, but has better recall. You can configure Lucene to turn this off. See DatabaseConfig for details.
+Duke uses fuzzy searching in Lucene by default, which is very slow, but has better recall. You can configure Lucene to turn this off. See [DatabaseConfig](https://github.com/larsga/Duke/wiki/DatabaseConfig) for details.
 
 ## Reducing record comparisons
 
