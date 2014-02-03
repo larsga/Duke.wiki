@@ -1,5 +1,3 @@
-## Introduction
-
 This page contains a list of tips for making Duke run faster.
 
 ## Turn off fuzzy searching
