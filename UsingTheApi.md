@@ -1,6 +1,6 @@
 The first thing you need is a populated Configuration object (all classes mentioned here are in the ```no.priv.garshol.duke``` package). You can do this through the API, but the easiest way is to write an [XML configuration file](https://github.com/larsga/Duke/wiki/XMLConfig) and then load it by calling ```ConfigLoader.load(filename)```. Once that's done you need a ```Processor```, which you can instantiate with the constructor ```new Processor(config)```.
 
-Before starting the processor you need to register a [MatchListener]() so that the processor will inform you when it finds matches. The easiest way to implement one is to subclass ```AbstractMatchListener```.
+Before starting the processor you need to register a [MatchListener](https://github.com/larsga/Duke/wiki/MatchListener) so that the processor will inform you when it finds matches. The easiest way to implement one is to subclass ```AbstractMatchListener```.
 
 Now you're ready. To find duplicates, call ```Processor.deduplicate()```. To link across groups of data sources, call ```Processor.link()```.
 
