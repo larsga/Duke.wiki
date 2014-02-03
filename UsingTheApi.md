@@ -42,4 +42,4 @@ The full javadoc is hosted [off-site](http://www.garshol.priv.no/download/duke/o
 
 ## Maven repository
 
-To include Duke in your Maven project, see the [MavenSetup]() page. 
+To include Duke in your Maven project, see the [MavenSetup](https://github.com/larsga/Duke/wiki/MavenSetup) page. 
