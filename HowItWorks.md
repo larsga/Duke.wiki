@@ -16,7 +16,7 @@ First, Duke will read the data from some DataSources, and create internal Duke R
 
 Then, Duke will do a detailed comparison of the records to see what the chances are that they represent the same customer. We use the following configuration:
 
-```
+```xml
   <schema>
     <threshold>0.732</threshold>
 
@@ -52,7 +52,7 @@ Then, Duke will do a detailed comparison of the records to see what the chances 
 
 Note the comparator named address-comp. That's a reference to an object instantiated above schema, like this. In general, you can create any object using the syntax below, and then always refer to it wherever you can refer to a class.
 
-```
+```xml
   <object class="no.priv.garshol.duke.comparators.WeightedLevenshtein$DefaultWeightEstimator"
           name="estimator">
     <param name="digit-weight" value="10.0"/>
