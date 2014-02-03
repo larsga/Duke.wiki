@@ -61,15 +61,15 @@ Running the genetic algorithm with a population of 100 configurations for 100 ge
 
 If you have a big data set you'll need to make a subset and run the genetic algorithm on that. Take care in selecting the subset, because if there are any quirks in the subset the algorithm will adapt to those. The best approach is to use a random number generator and select the records to look at completely by random. Otherwise you run the risk that the algorithm will give you a configuration that works perfectly on the subset and poorly on the complete data set.
 
-You may want to set the --threads=N parameter to the number of CPU cores you have in order to speed things up.
+You may want to set the ```--threads=N``` parameter to the number of CPU cores you have in order to speed things up.
 
-See also the (PerformanceTuning)[] page.
+See also the [PerformanceTuning]() page.
 
 ## Background
 
-A (blog post describing the genetic algorithm)[http://www.garshol.priv.no/blog/225.html] and how it works.
+A [blog post describing the genetic algorithm](http://www.garshol.priv.no/blog/225.html) and how it works.
 
-Another blog post on the (active learning approach)[http://www.garshol.priv.no/blog/262.html].
+Another blog post on the [active learning approach](http://www.garshol.priv.no/blog/262.html).
 
 ## Feedback
 
