@@ -65,7 +65,7 @@ Note the comparator named address-comp. That's a reference to an object instanti
 To return to the schema fragment above, the threshold says that unless the probability that the records represent the same thing is computed to be 0.732 (that is, 73.2%) or higher, we will not consider the records the same. The high and low elements give the probability to be used if the property values are exactly the same, or entirely different, respectively. Properties that lack a value in one of the records are ignored.
 
 The comparison of records 1 and 2 comes out like this:
-```
+```ruby
 ---ADDRESS1
 'main street 101' ~ 'mian street 101': 0.867 (prob 0.6127)
 Result: 0.5 -> 0.6127
@@ -83,7 +83,7 @@ Overall: 0.8967
 We start by comparing the addresses, which are fairly similar, with a similarity of 0.87. That gives us a probability of 0.61 of the records being the same. Then we compare the names, which are also very similar, so the probability from this property is 0.79. We then combine that with the probability from the address (0.61), to get a new probability of 0.85. The zip codes are also the same, which takes us even higher, and we wind up with 0.897, which is well over 0.732, and so Duke considers the records to represent the same person.
 
 If we compare records 1 and 3 it comes out rather differently:
-```
+```ruby
 ---ADDRESS1
 'main street 101' ~ 'main street 201': 0.73 (prob 0.58)
 Result: 0.5 -> 0.58
