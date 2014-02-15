@@ -22,6 +22,6 @@ Records are compared according to the configuration on the `property` elements. 
 
 There are two modes of operation: DeduplicationMode and RecordLinkageMode.
 
-http://www.garshol.priv.no/download/duke/duke-arch.png
+![](http://www.garshol.priv.no/download/duke/duke-arch.png)
 
 Duke will report its findings to the MatchListener. You can write your own MatchListeners, or use those which come with Duke.
