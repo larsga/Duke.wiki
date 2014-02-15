@@ -24,7 +24,7 @@ get from string 1 to string 2.
 
 If in doubt, use this comparator.
 
-## !WeightedLevenshtein
+## WeightedLevenshtein
 
 A configurable version of Levenshtein where edit operations can
 be assigned different weights. Very useful in cases where numbers
@@ -35,7 +35,7 @@ this, because Main Street 12 and Main Street 14 are very different.
 **estimator**: takes an instance of the estimator interface, which is
 used to compute the actual edit operation weights.
 
-## !JaroWinkler
+## JaroWinkler
 
 The Jaro-Winkler similarity measure, which many studies have
 found to be the best available general string comparator for
@@ -54,18 +54,18 @@ Uses q-grams comparison. It seems to be similar to Levenshtein, but a bit more e
 
 # Simple comparators
 
-## !ExactComparator
+## ExactComparator
 
 Reports 0.0 if the values are not equal and 1.0 if they are.
 
-## !DifferentComparator
+## DifferentComparator
 
 Reports 1.0 if the values are not equal and 0.0 if they are (the
-inverse of !ExactComparator).
+inverse of ExactComparator).
 
 # Specialized comparators
 
-## !GeopositionComparator
+## GeopositionComparator
 
 Compares latitude/longitude positions by the distance between
 them along the earth's surface. Expects values of the form "60.21,23.55" in WGS84,
@@ -74,12 +74,12 @@ with latitude first, and longitude second.
 **max-distance**: the distance (in meters) at which positions are
 considered entirely different. Defaults to 100 meters.
 
-## !NumericComparator
+## NumericComparator
 
 Compares two numbers. Returns the ratio of the smaller number to
 the greater.
 
-## !PersonNameComparator
+## PersonNameComparator
 
 A rule-based comparator which understands the structure of
 personal names. It knows about things like initials, middle
@@ -88,30 +88,30 @@ Uses Levenshtein to account for typos.
 
 # Phonetic comparators
 
-## !SoundexComparator
+## SoundexComparator
 
 Compares terms using Soundex. If two terms have the same Soundex
 code they are considered equal (1.0), if not they are
 different (0.0).
 
-## !MetaphoneComparator
+## MetaphoneComparator
 
 Similar to Soundex, but using the finer-grained Metaphone code
 scheme.
 
-## !NorphoneComparator
+## NorphoneComparator
 
 A Norwegian version of Metaphone for Norwegian names.
 
 # Token set comparators
 
-## !DiceCoefficientComparator
+## DiceCoefficientComparator
 
 Computes the Dice coefficient of two tokenized strings. Tokens
 are compared using exact comparison by default, but any
 comparator can be used to compare tokens.
 
-## !JaccardIndexComparator
+## JaccardIndexComparator
 
 Computes the Jaccard index of two tokenized strings. Tokens are
 compared using exact comparison by default, but any comparator
