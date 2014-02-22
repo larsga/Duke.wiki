@@ -185,3 +185,18 @@ Once this is done you can refer to the configured object further down with:
 ## Configuring databases
 
 Duke can use different strategies for finding candidate matches, and this is dictated by which database implementation you use. To learn more about this, see [DatabaseConfig](DatabaseConfig).
+
+## Lookup properties
+
+Duke figures out by itself which properties to use to search for similar records, but sometimes it gets this wrong. To help Duke you can configure this manually, like so:
+
+```
+    <property lookup="true">
+      <name>NAME</name> 
+      <comparator>no.priv.garshol.duke.Levenshtein</comparator>
+      <low>0.3</low>
+      <high>0.88</high>
+    </property>    
+```
+
+This tells Duke to use the NAME property when searching for candidate records to compare. Other possible values are `false`, meaning don't use this property, `required`, meaning search and require the values to match exactly, and `default`, meaning let Duke decide whether to consider this a lookup property.
