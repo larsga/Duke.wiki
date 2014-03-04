@@ -1,5 +1,9 @@
 Contains the release notes for older Duke versions from before the move to Github.
 
+## Duke 1.2
+
+See [1.2 Release Notes](https://github.com/larsga/Duke/releases/tag/duke-1.2).
+
 ## Duke 1.1
 
 The main new feature in this version is the GeneticAlgorithm, which can be used to automatically tune a configuration.
