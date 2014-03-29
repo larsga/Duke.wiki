@@ -15,7 +15,7 @@ All cleaners are found in the package `no.priv.garshol.duke.cleaners`.  [The pac
 
 ### LowerCaseNormalizeCleaner
 
-The default cleaner for string values.  It lowercases all
+The most widely used cleaner for string values.  It lowercases all
 letters, removes whitespce at beginning and end, and normalizes
 whitespace in between tokens. It also removes accents, turning é
 into e, and so on.
