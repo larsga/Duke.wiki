@@ -18,7 +18,8 @@ This is the original database, and still the default. It indexes up the records 
 1.     **max-search-hits**: The maximum number of candidate records to return. By default there is no limitation. Setting this to 10, for example, can speed up processing dramatically.
 1.     **min-relevance**: Don't return candidates which have lower Lucene relevance ranking than this. Relevance is always a number between 1.0 and 0.0, and the most relevant record always has 1.0. 0.9 is often a good value. Defaults to 0.0.
 1.     **fuzzy-search**: Whether to use fuzzy searching, which is slow. Defaults to true.
-1.     **path**: Where to store the Lucene index to disk. If not set, the index is kept in memory. 
+1.     **path**: Where to store the Lucene index to disk. If not set, the index is kept in memory.
+1.     **boost-mode**: Whether to use Lucene's boosting mechanism to adjust the relative importance of the different properties, based on their probabilities. "NONE" means no boost, while "QUERY" means set the boosts at query time (default), and "INDEX" means write boosts into the Lucene index. Boost generally improves both precision and recall when using max-search-hits or min-relevance. For reasons that are not understood, "INDEX" gives better results that "QUERY".
 
 ## InMemoryDatabase
 
