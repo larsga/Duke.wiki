@@ -4,7 +4,7 @@ All data to be deduplicated or linked by Duke must come from a data source. A da
 
 Note that you can have any number of data sources in the same XML configuration file.
 
-Note that if you use ElasticSearch there is a (separate project)[http://github.com/YannBrrd/elasticsearch-entity-resolution] providing a plug-in for using Duke to deduplicate data in ElasticSearch.
+Note that if you use ElasticSearch there is a [separate project](http://github.com/YannBrrd/elasticsearch-entity-resolution) providing a plug-in for using Duke to deduplicate data in ElasticSearch.
 
 ## The built-in data sources
 
@@ -178,7 +178,7 @@ Below is the same example reformulated to tabular mode:
 
 ## JSON data source
 
-(This data source is in the Git repo and will be included in the next release. Contributed by (dmnpignaud)[https://github.com/dmnpignaud].)
+(This data source is in the Git repo and will be included in the next release. Contributed by [dmnpignaud](https://github.com/dmnpignaud).)
 
 It can read JSON files from disk, and has some more flexible alternatives in the API. There is just one configuration option:
 
