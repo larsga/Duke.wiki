@@ -9,7 +9,8 @@ Note that if you use ElasticSearch there is a (separate project)[http://github.c
 ## The built-in data sources
 
 All the data sources are implemented by classes in the no.priv.garshol.duke package.
-CSV data source
+
+## CSV data source
 
 This source can read CSV files. Below is an example configuration:
 ```xml
@@ -173,6 +174,23 @@ Below is the same example reformulated to tabular mode:
             property="NAME"/>
     ...
   </sparql>
+```
+
+## JSON data source
+
+(This data source is in the Git repo and will be included in the next release. Contributed by (dmnpignaud)[https://github.com/dmnpignaud].)
+
+It can read JSON files from disk, and has some more flexible alternatives in the API. There is just one configuration option:
+
+* **file**: The file from which to read the JSON data.
+
+To use it, write:
+
+```xml
+<data-source class="no.priv.garshol.duke.datasources.JsonDataSource">
+  <param name="file" value="whatever.json"/>
+
+  ...
 ```
 
 ## Custom data sources
