@@ -48,7 +48,7 @@ This source can load data from a database over a JDBC connection. Below is an ex
 ```xml
   <jdbc>
     <param name="driver-class" value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
-    <param name="connection-string" value="jdbc:sqlserver://127.0.0.1"/>
+    <param name="connection-string" value="jdbc:sqlserver://127.0.0.1;databaseName=DATABASE_NAME"/>
     <param name="user-name" value="user"/>
     <param name="password" value="secret"/>
     <param name="query" value="
@@ -59,6 +59,8 @@ This source can load data from a database over a JDBC connection. Below is an ex
     ...
   </jdbc>
 ```
+If you are using SQL Server Integrated Security, add `;integratedSecurity=true` to the `connection-string` param. You may need to put sqljdbc_auth.dll (bundled with the driver) in your `System32` folder.
+
 The source connects to the database over JDBC, then issues the given SQL query, and the column references refer to the column names in the SQL result set.
 
 The configuration parameters are:
