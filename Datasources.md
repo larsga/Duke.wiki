@@ -190,7 +190,7 @@ To use it, write:
 
 ```xml
 <data-source class="no.priv.garshol.duke.datasources.JsonDataSource">
-  <param name="file" value="whatever.json"/>
+  <param name="input-file" value="whatever.json"/>
 
   ...
 ```
