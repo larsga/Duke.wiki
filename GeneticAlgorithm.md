@@ -23,6 +23,7 @@ java no.priv.garshol.duke.genetic.Driver countries.xml
 ## How to get started
 
 To get off the ground you need a complete Duke configuration. That is, you must have data sources, cleaning, and comparison set up. The threshold, comparators, and high and low probabilities don't have to make any sense, but you do have to set them up. This is so Duke knows what properties are in the schema.
+
 ### Active mode
 
 If you don't have a test file, simply run the genetic algorithm as follows:
@@ -47,7 +48,7 @@ Now all your answers will be recorded in links.txt. If you stop the algorithm an
 
 Now it will remember what you told it last time, but it will still ask you 10 questions for each generation. It will also assume that there exist correct links which are not in your test file. Any new answers will be added to the end of the link file, so you can rerun with these parameters many times.
 
-## Passive mode
+### Passive mode
 
 If you do have a test file, simply run Duke like this:
 
