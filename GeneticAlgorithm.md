@@ -46,6 +46,7 @@ Now all your answers will be recorded in links.txt. If you stop the algorithm an
 ```
 
 Now it will remember what you told it last time, but it will still ask you 10 questions for each generation. It will also assume that there exist correct links which are not in your test file. Any new answers will be added to the end of the link file, so you can rerun with these parameters many times.
+
 ## Passive mode
 
 If you do have a test file, simply run Duke like this:
@@ -55,7 +56,8 @@ If you do have a test file, simply run Duke like this:
 ```
 
 With these parameters Duke will not ask you any questions, and it will keep running, assuming all correct links are in the test file, and that all links which are not in there are wrong.
-Performance
+
+## Performance
 
 Running the genetic algorithm with a population of 100 configurations for 100 generations (which is the default) means running Duke 10,000 times. If each run takes a second that means 2 hours and 45 minutes to do the whole thing. It follows that running the genetic algorithm on a big data set is not really going to work very well.
 
