@@ -32,9 +32,9 @@ The configuration parameters are:
 
 *     **input-file**: refers to the CSV file
 *     **encoding**: the character encoding of the file
-*     **skip-lines**: number of initial lines to skip over
-*     **header-line**: is there a header line with column names? (true|false)
-*     **separator**: column separator character (',') in Mercurial, coming in version 1.2 
+*     **skip-lines**: number of initial lines to skip over (default: 0)
+*     **header-line**: is there a header line with column names? (true|false, default: true)
+*     **separator**: column separator character (default ',')
 
 If a CSV column can contain multiple values separated textually, configure the column with
 ```xml
