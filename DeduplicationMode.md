@@ -2,6 +2,6 @@ In deduplication mode, all records are matched against all other records to find
 
 To use it with the [XMLConfig](https://github.com/larsga/Duke/wiki/XMLConfig), just write a normal configuration with a flat list of [Datasources](https://github.com/larsga/Duke/wiki/Datasources).
 
-When [UsingTheAPI](), call ```Processor.deduplicate()``` to run in deduplication mode.
+When [[UsingTheAPI]], call ```Processor.deduplicate()``` to run in deduplication mode.
 
 The alternative is [RecordLinkageMode](https://github.com/larsga/Duke/wiki/RecordLinkageMode). 
