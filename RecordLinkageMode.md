@@ -4,4 +4,4 @@ In record linkage mode, Duke will not attempt to find duplicates within each set
 
 In the [XMLConfig](https://github.com/larsga/Duke/wiki/XMLConfig), set up record linkage mode by separating your [Datasources](https://github.com/larsga/Duke/wiki/Datasources) into two ```<group>``` elements.
 
-When [UsingTheAPI](), call the ```Processor.link``` method. 
+When [[UsingTheAPI]], call the ```Processor.link``` method. 
