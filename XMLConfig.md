@@ -64,7 +64,7 @@ The rest of this page goes through the details. For more examples, see [Examples
 
 ## Schema
 
-Duke compares two records by examining the properties one by one. The `property` elements describe the comparison of each property. The comparison is done by a Comparator (see that page for details). If the values compare exactly, Duke assumes the probability of the two records representing the same object to be the `high` probability. If the values are completely unlike, Duke assumes the probability is the `low` probability. If one of the records has no value for the property Duke considers that it hasn't seen any evidence and skips the property.
+Duke compares two records by examining the properties one by one. The `property` elements describe the comparison of each property. The comparison is done by a [[Comparator]]. If the values compare exactly, Duke assumes the probability of the two records representing the same object to be the `high` probability. If the values are completely unlike, Duke assumes the probability is the `low` probability. If one of the records has no value for the property Duke considers that it hasn't seen any evidence and skips the property.
 
 Note that a property can be declared to have `type="ignore"`, in which case Duke will not use it to compare records.
 
