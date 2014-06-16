@@ -18,7 +18,7 @@ There is [an API for embedding Duke](UsingTheAPI) into web services and applicat
 
 First, Duke loads data from the specified [[Data Sources|data sources]]. Then, the data is cleaned (that is, normalized), by calling a [[Cleaner]] (an instance of the `Cleaner` interface). The `column` elements inside the data sources pick up data from the source which are cleaned (if a cleaner is specified) and put into a record in the specified property.
 
-Records are compared according to the configuration on the `property` elements. Comparison is done by a [[Comparator]] (an instance of the `Comparator` interface). For more detail on this process, see HowItWorks.
+Records are compared according to the configuration on the `property` elements. Comparison is done by a [[Comparator]] (an instance of the `Comparator` interface). For more detail on this process, see [[HowItWorks]].
 
 There are two modes of operation: DeduplicationMode and RecordLinkageMode.
 
