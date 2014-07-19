@@ -43,6 +43,8 @@ it returns null.
 
 **group**: The number of the group to extract. 1 by default.
 
+**discard-group**: Changes the behaviour so the cleaner instead discards the matching group and keeps the rest of the string.
+
 ### MappingFileCleaner
 
 Uses a mapping file to map incoming values to new values.
