@@ -111,8 +111,12 @@ Computes the Dice coefficient of two tokenized strings. Tokens
 are compared using exact comparison by default, but any
 comparator can be used to compare tokens.
 
+**comparator**: The comparator to use to compare tokens.
+
 ## JaccardIndexComparator
 
 Computes the Jaccard index of two tokenized strings. Tokens are
 compared using exact comparison by default, but any comparator
 can be used to compare tokens.
+
+**comparator**: The comparator to use to compare tokens.
