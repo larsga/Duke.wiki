@@ -169,9 +169,9 @@ Below is the same example reformulated to tabular mode:
       ORDER BY ?uri
     "/>
 
-    <column name="?uri"
+    <column name="uri"
             property="ID"/>
-    <column name="?name"
+    <column name="name"
             cleaner="no.priv.garshol.duke.LowerCaseNormalizeCleaner"
             property="NAME"/>
     ...
