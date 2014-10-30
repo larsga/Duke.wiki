@@ -12,7 +12,7 @@ A number of comparators are provided with Duke, but it's trivial to
 implement your own by implementing the [no.priv.garshol.duke.Comparator](http://www.garshol.priv.no/download/duke/no/priv/garshol/duke/Comparator.html)
 interface.
 
-All comparators are in the package `no.priv.garshol.duke.cleaners`.  The [javadoc for the package](http://www.garshol.priv.no/download/duke/no/priv/garshol/duke/comparators/package-summary.html) has more details.
+All comparators are in the package `no.priv.garshol.duke.comparators`.  The [javadoc for the package](http://www.garshol.priv.no/download/duke/no/priv/garshol/duke/comparators/package-summary.html) has more details.
 
 # String comparators
 
