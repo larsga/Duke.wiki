@@ -8,4 +8,4 @@ Simply follow the Github model and fork the repository, then push your changes i
 
 # Coding style
 
-It's helpful if patches adhere to the CodingStyle. If not, I will accept them anyway, but rework them until they do.
+It's helpful if patches adhere to the [[CodingStyle]]. If not, I will accept them anyway, but rework them until they do.
