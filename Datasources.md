@@ -194,7 +194,7 @@ To use it, write:
 
   ...
 ```
-## MongoDB as Datasource
+## MongoDB
 
 **Note**: This data source was added after the 1.2 release, so it will
 not be available before 1.3 is released. Unless you check out the
