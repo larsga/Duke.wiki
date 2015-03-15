@@ -8,7 +8,7 @@ To run Duke, give the command
 
     java no.priv.garshol.duke.Duke
 
-That will print out the available options. For help on how to set things up optimally, see the TuningGuide.
+That will print out the available options. For help on how to set things up optimally, see the [[TuningGuide]].
 
 # API
 
