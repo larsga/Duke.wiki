@@ -20,7 +20,7 @@ First, Duke loads data from the specified [[data sources|Datasources]]. Then, th
 
 Records are compared according to the configuration on the `property` elements. Comparison is done by a [[Comparator]] (an instance of the `Comparator` interface). For more detail on this process, see [[HowItWorks]].
 
-There are two modes of operation: DeduplicationMode and RecordLinkageMode.
+There are two modes of operation: [[DeduplicationMode]] and [[RecordLinkageMode]].
 
 ![](http://www.garshol.priv.no/download/duke/duke-arch.png)
 
