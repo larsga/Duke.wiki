@@ -17,7 +17,8 @@ Set batch size with command-line parameters if running Duke on the command-line,
 ## More memory
 
 Giving the Java process more memory will enable Lucene to cache more of the search index, speeding up searching. Note that you must take care not to use so much memory that the machine starts swapping, because if you do everything will be dog slow.
-Multithreading
+
+## Multithreading
 
 This one is obvious: use more than one thread. Do not use more threads than you have CPUs, however, or you'll find that the overhead of managing the threads eats up the gain.
 
