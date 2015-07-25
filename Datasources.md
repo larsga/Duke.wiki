@@ -105,7 +105,7 @@ Below is an example configuration:
 
     <column name="?uri" property="ID"/>
     <column name="http://xmlns.com/foaf/0.1/name"
-            cleaner="no.priv.garshol.duke.LowerCaseNormalizeCleaner"
+            cleaner="no.priv.garshol.duke.cleaners.LowerCaseNormalizeCleaner"
             property="NAME"/>
     ...
   </ntriples>
@@ -139,7 +139,7 @@ Below is an example configuration in triple-mode:
     <column name="?uri"
             property="ID"/>
     <column name="http://xmlns.com/foaf/0.1/name"
-            cleaner="no.priv.garshol.duke.LowerCaseNormalizeCleaner"
+            cleaner="no.priv.garshol.duke.cleaners.LowerCaseNormalizeCleaner"
             property="NAME"/>
     ...
   </sparql>
@@ -172,7 +172,7 @@ Below is the same example reformulated to tabular mode:
     <column name="uri"
             property="ID"/>
     <column name="name"
-            cleaner="no.priv.garshol.duke.LowerCaseNormalizeCleaner"
+            cleaner="no.priv.garshol.duke.cleaners.LowerCaseNormalizeCleaner"
             property="NAME"/>
     ...
   </sparql>
