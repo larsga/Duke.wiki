@@ -53,7 +53,7 @@ following:
 
 # The configuration
 
-The [actual configuration](http://code.google.com/p/duke/source/browse/doc/example-data/deichmann.xml) sets up the mappings and all that.
+The [actual configuration](https://github.com/larsga/Duke/blob/master/doc/example-data/deichmann.xml) sets up the mappings and all that.
 Note the reference to a file path for storing the Lucene index.
 In this case the data sets are so big that it's best to put the
 index on disk. We also use a rather high threshold (at 0.77),
