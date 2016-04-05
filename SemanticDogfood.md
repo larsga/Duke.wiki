@@ -4,9 +4,9 @@ Here we use about [conference presenters at semantic web conferences](http://dat
 
 There are about 7500 presenters, data about whom are found in an NTriples file. We have an identifying URI for each, NAME, MBOX_HASH, HOMEPAGE, and AFFILIATION. The MBOX_HASH is not the email address (which is private information), but a SHA1 hash of the email address.
 
-[The configuration file](http://code.google.com/p/duke/source/browse/doc/example-data/dogfood.xml) contains the setup, including mapping from NTriples to Duke records, cleaners, comparators, probabilities, etc. Note that most of the properties are compared exactly, as they are either identifiers or hashes.
+[The configuration file](https://github.com/larsga/Duke/blob/master/doc/example-data/dogfood.xml) contains the setup, including mapping from NTriples to Duke records, cleaners, comparators, probabilities, etc. Note that most of the properties are compared exactly, as they are either identifiers or hashes.
 
-[The test file](http://code.google.com/p/duke/source/browse/doc/example-data/dogfood-test.txt) contains a set of links carefully vetted by hand, often by Googling the people involved and checking their home pages, bibliographies, etc to make sure the links really are correct.
+[The test file](https://github.com/larsga/Duke/blob/master/doc/example-data/dogfood-test.txt) contains a set of links carefully vetted by hand, often by Googling the people involved and checking their home pages, bibliographies, etc to make sure the links really are correct.
 
 # Trying it out
 
