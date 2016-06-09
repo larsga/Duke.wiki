@@ -6,7 +6,7 @@ Duke uses fuzzy searching in Lucene by default, which is very slow, but has bett
 
 ## Reducing record comparisons
 
-By default, for each record Duke will compare it with all candidate records returned by Lucene. As a rule only a small fraction of these are actually considered matches. In order to reduce the number of candidates compared you can set some tuning parameters. Using these can improve performance with orders of magnitude, at the cost of losing some percentage points of recall. See DatabaseConfig for details.
+By default, for each record Duke will compare it with all candidate records returned by Lucene. As a rule only a small fraction of these are actually considered matches. In order to reduce the number of candidates compared you can set some tuning parameters. Using these can improve performance with orders of magnitude, at the cost of losing some percentage points of recall. See [DatabaseConfig](https://github.com/larsga/Duke/wiki/DatabaseConfig) for details.
 
 ## Bigger batches
 
