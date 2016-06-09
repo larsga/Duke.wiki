@@ -26,8 +26,7 @@ You can control the number of threads with --threads=N on the command-line, or P
 
 ## Use a faster database
 
-The Lucene database is not the fastest option in Duke. The KeyValueDatabase and the blocking databases are considerably faster. See DatabaseConfig for more details.
-In record linkage mode
+The Lucene database is not the fastest option in Duke. The KeyValueDatabase and the blocking databases are considerably faster. See [DatabaseConfig](https://github.com/larsga/Duke/wiki/DatabaseConfig) for more details.
 
 When using record linkage mode, put the biggest group first in the configuration. This makes linking run faster. Also, when tuning the configuration you can run the command-line tool with --noreindex, which is much faster, as it will only process the second group.
 
