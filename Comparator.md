@@ -18,7 +18,7 @@ All comparators are in the package `no.priv.garshol.duke.comparators`.  The [jav
 
 ## Levenshtein
 
-Uses Levenshtein edit distance to compute the similarity.
+Uses [Levenshtein](https://en.wikipedia.org/wiki/Levenshtein_distance) edit distance to compute the similarity.
 Basically, it measures the number of edit operations needed to
 get from string 1 to string 2.
 
@@ -37,8 +37,7 @@ used to compute the actual edit operation weights.
 
 ## JaroWinkler
 
-The Jaro-Winkler similarity measure, which many studies have
-found to be the best available general string comparator for
+The [Jaro-Winkler](https://en.wikipedia.org/wiki/Jaro%E2%80%93Winkler_distance) similarity measure, which many studies have found to be the best available general string comparator for
 deduplication. Use this for short strings like given names and
 family names. Not so good for longer, general strings.
 
@@ -90,13 +89,11 @@ Uses Levenshtein to account for typos.
 
 ## SoundexComparator
 
-Compares terms using Soundex. If two terms have the same Soundex
-code they are considered equal (1.0), if not they are
-different (0.0).
+[SoundexComparators](https://en.wikipedia.org/wiki/Soundex) compares terms using Soundex. If two terms have the same Soundex code they are considered equal (1.0), if not they are different (0.0).
 
 ## MetaphoneComparator
 
-Similar to Soundex, but using the finer-grained Metaphone code
+[MetaphoneComparator](https://en.wikipedia.org/wiki/Metaphone) is similar to Soundex, but using the finer-grained Metaphone code
 scheme.
 
 ## NorphoneComparator
@@ -107,7 +104,7 @@ A Norwegian version of Metaphone for Norwegian names.
 
 ## DiceCoefficientComparator
 
-Computes the Dice coefficient of two tokenized strings. Tokens
+Computes the [Dice coefficient](https://en.wikipedia.org/wiki/S%C3%B8rensen%E2%80%93Dice_coefficient) of two tokenized strings. Tokens
 are compared using exact comparison by default, but any
 comparator can be used to compare tokens.
 
@@ -115,7 +112,7 @@ comparator can be used to compare tokens.
 
 ## JaccardIndexComparator
 
-Computes the Jaccard index of two tokenized strings. Tokens are
+Computes the [Jaccard index](https://en.wikipedia.org/wiki/Jaccard_index) of two tokenized strings. Tokens are
 compared using exact comparison by default, but any comparator
 can be used to compare tokens.
 
