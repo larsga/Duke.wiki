@@ -194,6 +194,15 @@ To use it, write:
 
   ...
 ```
+
+**Note**: The entire JSON dataset must **not** be between brackets and entries must **not** be separated by commas. Of course, you can use brackets inside each entry. For example:
+
+```javascript
+{"entry": "1", "name": "John", "last_name": "Doe"}
+{"entry": "2", "name": "Jon", "last_name": "Doe"}
+{"entry": "3", "name": ["John", "Jone"], "last_name": "Do"}
+```
+
 ## MongoDB
 
 **Note**: This data source was added after the 1.2 release, so it will
